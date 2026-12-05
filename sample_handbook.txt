@@ -1,0 +1,13 @@
+Engineering Onboarding & Operations Handbook (v2.1)
+
+1. Incident Response & SLA Policy
+Critical (P1) production outages must be acknowledged within 15 minutes and resolved or mitigated within 4 hours. High-priority (P2) defects carry a 24-hour SLA. Standard (P3) feature or UI bugs are triaged during weekly sprints with a 7-day target resolution window.
+
+2. API Security & Access Control
+All internal and external REST APIs must enforce Role-Based Access Control (RBAC) with short-lived Bearer tokens signed using HMAC-SHA256 or RS256. Tokens expire after 60 minutes and must never be committed to version control.
+
+3. Code Review & CI/CD Standards
+Every pull request requires at least one peer approval and passing automated unit tests via pytest before merging into the main branch. Deployments to staging happen automatically on merge; production releases require a tagged semantic version (e.g., v1.4.0).
+
+4. AI & Prompt Engineering Guidelines
+Generative AI features using Retrieval-Augmented Generation (RAG) must include inline source citations for factual claims and explicitly refuse out-of-scope queries rather than hallucinating unsupported facts. Prompt changes must be benchmarked against the evaluation dataset before release.

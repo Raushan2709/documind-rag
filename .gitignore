@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+vectorstore/
+eval_report.md
+eval_report.json
+.DS_Store

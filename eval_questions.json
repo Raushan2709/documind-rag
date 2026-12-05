@@ -1,0 +1,32 @@
+[
+  {
+    "id": "Q1",
+    "question": "What is the SLA resolution time for Critical P1 production outages?",
+    "expected_keywords": ["15 minutes", "4 hours", "P1"],
+    "should_refuse": false
+  },
+  {
+    "id": "Q2",
+    "question": "How long do API Bearer tokens remain valid before expiring?",
+    "expected_keywords": ["60 minutes", "RBAC", "Bearer"],
+    "should_refuse": false
+  },
+  {
+    "id": "Q3",
+    "question": "What is required before merging a pull request into the main branch?",
+    "expected_keywords": ["peer approval", "pytest", "unit tests"],
+    "should_refuse": false
+  },
+  {
+    "id": "Q4",
+    "question": "What should a RAG feature do when a query is out of scope?",
+    "expected_keywords": ["refuse", "source citations", "hallucinating"],
+    "should_refuse": false
+  },
+  {
+    "id": "Q5",
+    "question": "What is the office cafeteria lunch menu for Fridays?",
+    "expected_keywords": [],
+    "should_refuse": true
+  }
+]
