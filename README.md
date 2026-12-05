@@ -1,10 +1,5 @@
 # DocuMind RAG — AI Document Q&A & Evaluation Assistant
 
-[[https://img.shields.io/badge/Live%20Demo-Streamlit%20App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white]](https://documind-rag-jh8xxfdtfi4dgglzpvaeim.streamlit.app/)
-[[https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white]](https://www.python.org/)
-[[https://img.shields.io/badge/FastAPI-REST%20API-009688?style=for-the-badge&logo=fastapi&logoColor=white]](https://fastapi.tiangolo.com/)
-[[https://img.shields.io/badge/RAG-LangChain%20%7C%20FAISS-1C3C3C?style=for-the-badge]](https://www.langchain.com/)
-
 **Live App:** [documind-rag-jh8xxfdtfi4dgglzpvaeim.streamlit.app](https://documind-rag-jh8xxfdtfi4dgglzpvaeim.streamlit.app/)
 
 DocuMind RAG is an end-to-end **Retrieval-Augmented Generation (RAG)** application built with **Python, FastAPI, and Streamlit**. It ingests PDF, Markdown, and text documents, retrieves relevant context chunks using vector similarity, generates grounded answers with inline source citations, and includes an automated evaluation harness to measure retrieval and citation quality.
@@ -36,3 +31,22 @@ PDF / TXT / MD Upload
         │
         ├──► FastAPI REST API (/ingest, /query, /documents)
         └──► Streamlit Web UI (Live Demo + Evidence Inspector)
+
+Run Locally
+Bash
+# 1. Clone the repository
+git clone [https://github.com/Raushan2709/documind-rag.git](https://github.com/Raushan2709/documind-rag.git)
+cd documind-rag
+
+# 2. Install dependencies
+pip install -r requirements.txt
+
+# 3. Configure environment (defaults to offline local mode)
+cp .env.example .env
+
+# 4. Run unit tests & evaluation harness
+python -m pytest -v
+python -m evaluate
+
+# 5. Launch the Streamlit UI
+python -m streamlit run app.py
