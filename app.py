@@ -3,7 +3,13 @@ import tempfile
 
 import streamlit as st
 
-from src.rag_pipeline import RAGPipeline
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+try:
+    from src.rag_pipeline import RAGPipeline
+except ModuleNotFoundError:
+    from rag_pipeline import RAGPipeline
 
 st.set_page_config(page_title="DocuMind RAG", page_icon="📄", layout="wide")
 st.title("DocuMind RAG — AI Document Q&A Assistant")
